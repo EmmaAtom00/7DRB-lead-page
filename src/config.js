@@ -25,7 +25,7 @@ export const CONFIG = {
 
   // Optional: path to your photo, e.g. "/me.jpg" (put the file in /public).
   // Leave empty to show your initials instead.
-  YOUR_PHOTO: "",
+  YOUR_PHOTO: "/public/Jerrymind.jpg",
 
   // Real testimonials only. Leave empty and the section stays hidden.
   // Example: { name: "Ada", text: "I followed day 1 to 7 and..." }
