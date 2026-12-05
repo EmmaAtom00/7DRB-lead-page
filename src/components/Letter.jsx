@@ -15,7 +15,7 @@ export function Letter({ unlocked }) {
 
         <p>Dear Friend, let's be honest for a second.</p>
         <p>You've watched the videos. You've saved the posts. Maybe you even paid for a course or two.</p>
-        <p>And yet… <mark>you still haven't made your first sale.</mark></p>
+        <p>And yet… <mark>you still haven't made any money online.</mark></p>
         <p>Every day it doesn't happen, the doubt gets louder. <em>"Maybe this thing isn't for me."</em> <em>"Maybe you need money to make money."</em> <em>"Maybe it doesn't work here."</em></p>
         <p>Here's the truth nobody told you: <strong>you were never the problem.</strong> You were given a pile of information with no order, no daily steps and nobody to check your work.</p>
         <p>But it doesn't have to stay this way.</p>
