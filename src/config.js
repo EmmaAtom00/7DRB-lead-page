@@ -21,11 +21,11 @@ export const CONFIG = {
     "Hi! I just watched your free training and I'm ready to join the 7 Days Result Bootcamp. How do I get started?",
 
   // Shown in the letter sign-off and the "Message from" section
-  YOUR_NAME: "Your Coach",
+  YOUR_NAME: "Iniubong Jeremiah",
 
   // Optional: path to your photo, e.g. "/me.jpg" (put the file in /public).
   // Leave empty to show your initials instead.
-  YOUR_PHOTO: "./public/Jerrymind.jpg",
+  YOUR_PHOTO: `${import.meta.env.BASE_URL}Jerrymind.jpg`,
 
   // Real testimonials only. Leave empty and the section stays hidden.
   // Example: { name: "Ada", text: "I followed day 1 to 7 and..." }
